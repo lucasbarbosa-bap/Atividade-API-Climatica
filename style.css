@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+:root{
+    --Cor-Principal: black;
+    --Cor-Segundaria: green;
+    --Cor-Fundo: rgb(185, 176, 176);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    text-align: center;
+    align-self: center;
+
+    font-family: "Changa One";
+
+    margin: 50px;
+
+    background-color: var(--Cor-Fundo);
+}
+
+/*===== MARGENS ====*/
+
+header{
+    margin: 20px;
+}
+
+main{
+    margin: 40px 20px 40px;
+}
+
+footer{
+    margin: 20px 0 10px 0;
+    padding-top: 10px;
+}
+
+h1{
+    font-size: 100px;
+    font-weight: 400;
+}
+
+h2{
+    margin-top: 15px;
+    font-weight: 200;
+}
+
+h2,p{
+    padding-bottom: 10px;
+}
+
+#cityInput{
+    height: 50px;
+
+}
+
+footer{
+    border-top: solid 2px var(--Cor-Principal);
+}
+
+#getWeatherBtn{
+    height: 54px;
+    width: 60px;
+
+    margin-left: 5px;
+}
+
+h2,p{
+    width: 300px;
+
+    
+}
+
+div#weatherDisplay{
+    margin-top: 15px;
+    border: solid 2px var(--Cor-Principal);
+    border-radius: 100px;
+
+    justify-self: center;
+    width: 300px ;
+}
