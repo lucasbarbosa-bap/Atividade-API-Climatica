@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
 
 :root{
-    --Cor-Principal: black;
+    --Cor-Principal: cyan;
     --Cor-Segundaria: green;
-    --Cor-Fundo: rgb(185, 176, 176);
+    --Cor-Fundo: #1a1a1a;
 }
 
 *{
@@ -51,6 +51,8 @@ h2,p{
     padding-bottom: 10px;
 }
 
+/*===== MARGENS ====*/
+
 #cityInput{
     height: 50px;
 
@@ -65,6 +67,15 @@ footer{
     width: 60px;
 
     margin-left: 5px;
+
+    background-color: var(--Cor-Fundo);
+
+    color: white;
+}
+
+#getWeatherBtn:hover{
+    background-color: var(--Cor-Principal);
+    color: var(--Cor-Fundo);
 }
 
 h2,p{
@@ -75,9 +86,17 @@ h2,p{
 
 div#weatherDisplay{
     margin-top: 15px;
-    border: solid 2px var(--Cor-Principal);
-    border-radius: 100px;
+    border: solid 1.8px var(--Cor-Principal);
+    border-radius: 2px;
 
     justify-self: center;
     width: 300px ;
+}
+
+h1,h2,p{
+    color: var(--Cor-Principal);
+}
+
+footer p{
+    justify-self: center;
 }
